@@ -1,0 +1,1 @@
+Sensoria S3 project was the first device of our https://sensoria.cat product
