@@ -17,6 +17,8 @@ https://github.com/user-attachments/files/29427884/schematics_v7_raw_1.2.pdf
 ## 1st solution and the easiest one
 
 To leave the device connected to USB-C. That forces the system to never fully switch OFF. But obviously means a cable is always present which can be a bit invasive 
+IMPORTANT: Branch with this update is trmnl_x 
+https://github.com/martinberlin/trmnl-firmware-RTC-alternatives/tree/trmnl_x
 
 ## 2nd solution involves flashing this fork
 
