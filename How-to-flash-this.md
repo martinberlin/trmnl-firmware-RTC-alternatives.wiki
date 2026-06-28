@@ -17,16 +17,17 @@ https://github.com/user-attachments/files/29427884/schematics_v7_raw_1.2.pdf
 ## 1st solution and the easiest one
 
 To leave the device connected to USB-C. That forces the system to never fully switch OFF. But obviously means a cable is always present which can be a bit invasive 
-IMPORTANT: Branch with this update is trmnl_x 
-https://github.com/martinberlin/trmnl-firmware-RTC-alternatives/tree/trmnl_x
+
 
 ## 2nd solution involves flashing this fork
 
 Just clone this into a local folder and install Platformio IDE (VSCode with a plugin). 
 Lastly just follow TRMNL article to flash it. This fork has a modified code that wakes up using the RV3032 RTC after some time, sadly not always matching TRMNL standards but it does wake up, and battery lasts quite a long time much longer, than OWN trml devices!
 
+IMPORTANT: Branch with this update is [trmnl_x](https://github.com/martinberlin/trmnl-firmware-RTC-alternatives/tree/trmnl_x) 
+
 ## 3rd and last solution is to solder a Resistor and involves a soldering iron
 
 Not recommended but is one that can literally convert this into a standard TRMNL device.
 It's basically adding a 10K or similar value resistor between IO21, that is power hold pin, and 3V3. (Anything from 2K to 15K will work)
-A pull-up resistor to skip the full complete power-off mechanism.
+A pull-up resistor to skip the full complete power-off mechanism. I can provide images if anyone wants to go for this but would prefer option 2!
